@@ -41,7 +41,7 @@
 ---
 
 <p align="center">
-  Guarujá, SP 🇧🇷 · marido da Ana Paula, pai da Lara e do Calleb · criador do canal <b>Cantando com Jesus</b>
+  Guarujá, SP 🇧🇷 · marido da Ana Paula, pai da Lara, do Calleb e do Davi · criador do canal <b>Cantando com Jesus</b>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer" alt="" />
